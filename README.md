@@ -8,11 +8,11 @@
 
 ### Ciência da Computação - Unioeste.
 
-- Bolsista de Iniciação Tecnológica e Inovação na empresa Itaipu Parquetec.
+- Estagiária na Maratona de Programação, Itaipu Parquetec.
 
-- Interesses atuais: programação competitiva, HTML/CSS/JS, estrutura de dados em C.
+- Interesses atuais: programação competitiva, HTML/CSS/JS, estruturas de dados.
 
-- Principais repositórios: Maratona, Reunião, algoritmo_e_estrutura_de_dados.
+- Principais repositórios: Maratona, Reunião.
 
 ---
 
