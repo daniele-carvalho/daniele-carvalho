@@ -46,12 +46,6 @@
 ### Minhas contribuições
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=daniele-carvalho&show_icons=true&theme=dracula&border_color=9b59b6&title_color=9b59b6&icon_color=bb86fc" />
-
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=daniele-carvalho&layout=compact&langs_count=7&theme=dracula&border_color=9b59b6&title_color=9b59b6&icon_color=bb86fc" />
-</p>
-
-<p align="center">
   <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=daniele-carvalho&theme=dracula&border=9b59b6&fire=9b59b6" />
 </p>
 
